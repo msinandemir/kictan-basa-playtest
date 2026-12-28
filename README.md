@@ -1,32 +1,52 @@
-# Kıçtan Başa
+<div align="center">
 
-**Windows 64 bit · Türkçe · Tek oyunculu · 0.11.0 Test 1**
+# KIÇTAN BAŞA
 
-[**Oyunu indir ↗**](https://github.com/msinandemir/kictan-basa-playtest/releases/download/v0.11.0-playtest.1/KictanBasa.exe)　·　[Geri bildirim bırak](https://github.com/msinandemir/kictan-basa-playtest/issues/new?title=%5BWindows%200.11%5D%20&body=Gemi%20ve%20g%C3%B6rev%0A%0ANe%20yapt%C4%B1m%3F%0A%0ANe%20bekledim%20ve%20ne%20oldu%3F%0A%0ATekrar%20oluyor%20mu%3F%0A%0AVarsa%20FPS%2C%20ekran%20kart%C4%B1%20ve%20%C3%A7%C3%B6z%C3%BCn%C3%BCrl%C3%BCk%0A)　·　[Sürüm notları](https://github.com/msinandemir/kictan-basa-playtest/releases/tag/v0.11.0-playtest.1)
+**TERSANE SİMÜLASYONU　 /　 v1.0.0　 /　 WINDOWS x64**
 
-![Kuru havuzda Ada yolcu vapuru](ada.png)
+[**⬇　OYUNU İNDİR　·　108 MiB**](https://github.com/msinandemir/kictan-basa-playtest/releases/download/v1/KictanBasa.exe)　 ·　 [Sürüm notları](https://github.com/msinandemir/kictan-basa-playtest/releases/tag/v1)　 ·　 [Sorun bildir](https://github.com/msinandemir/kictan-basa-playtest/issues/new?title=%5Bv1%5D%20)
 
-Küçük bir tekneyle işe başla, tersanede ustalaş ve batıklara dal. 13 araçlık filoda yosunları kazı, midyeleri sök, pası temizle ve hasarlı yüzeyleri yenile. Her teslimatta bir sonraki ekipmanına biraz daha yaklaş.
+Türkçe　 •　 Tek oyunculu　 •　 25 araç　 •　 3 havuz　 •　 6 robot
 
-## İlk vardiya
+![Üç havuzlu tersane ve rıhtım](v1/rihtim.jpg)
 
-1. KictanBasa.exe dosyasını Windows x64 bilgisayarına indir ve çalıştır. Kurulum veya Godot gerekmez. Test sürümü dijital olarak imzalanmadı.
-2. Tab ile tableti aç. İşler bölümünde bir tekne seç. İlk işi elinle yapabilirsin.
-3. Teknenin çevresinde dolaş. Sol fare tuşunu basılı tutarak kirleri kazı. Eksik kalan yüzleri tabletten kontrol et.
-4. İşi tabletten teslim et. Kazancınla ekipmanını geliştir. Bakım araçlarını açınca hasarlı panelleri önce onar, sonra boya.
-5. Dalışta G tuşunu basılı tutarak saatine bak. Oksijen bitmeden yüzeye çık.
+</div>
 
-## Kontroller
+Bir sandal, bir kazıyıcı ve yosun tutmuş bir gövde. İlk işini teslim et, kazandığın parayla tersaneni büyüt. Kıyıda seni bekleyen konteyner gemileri de var, 35 metre derinlikte bakım isteyen su altı araçları da.
 
-- WASD ile hareket et, Shift ile hızlan.
-- Tab tableti, Esc duraklatma menüsünü açar.
-- 1 temizlik, 2 boya, 3 tamir aracını seçer.
-- Suda Ctrl ile dal, Boşluk ile yüksel. F ile incele, E ile robotu kullan.
+## Kuru havuzdan denizin dibine
 
-## Test ederken
+| **01　Gövdeyi ortaya çıkar** | **02　Derine dal** |
+| --- | --- |
+| ![Kuru havuzda Ada](v1/havuz02.jpg) | ![Vatoz ile su altı görevi](v1/dalis.jpg) |
+| Kabukları sök, paslı yüzeyleri temizle. Hasarlı panelleri onarıp boyayarak gemiyi yeni seferine hazırla. | Mercan veya Yengeç ile ilk dalışına çık. Ekipmanını geliştirirken daha derine in, batıklardaki izleri incele. |
+| **03　Tersaneyi yönet** | **04　Mars’a yer aç** |
+| ![Atlas üzerinde bakım robotu](v1/tamir.jpg) | ![Bankta Mars ile kahve molası](v1/mars.jpg) |
+| Bir havuzda robotlar bakım yaparken diğerinde işe koyul. Özel sözleşmelerin koşullarını karşılayıp prim kazan. | Rıhtımda kahveni içerken Mars yanına gelebilir. En sevdiğin kareleri çekip atölyendeki çerçevelere yerleştir. |
 
-İlk işte nerede zorlandın? Hangi gemide temizlik daha keyifliydi? Yarım kalan işe döndüğünde ilerlemen korundu mu? Sorun yaşarsan geminin adını ve izlediğin adımları yaz. Bildirimler herkese açık. Kişisel bilgi veya kayıt dosyası paylaşma.
+## İlk vardiyan
 
-![Su altında Vatoz](vatoz.png)
+1. **KictanBasa.exe** dosyasını indirip çalıştır. Kurulum veya ayrı bir Godot kurulumu gerekmez. Windows x64 sürümü dijital olarak imzalanmadı.
+2. **Tab** ile tableti aç. **İşler** bölümünden bir tekne seç. İlk işini elinle yapabilirsin.
+3. Sol fare tuşunu basılı tutarak yosunları ve midyeleri temizle. Teknenin etrafını dolaş, eksik yüzleri tabletten kontrol et.
+4. İşi teslim et ve ilk kazıyıcını al. Dalış setin açıldığında su altı tekliflerine göz at. Dalışta **G** tuşunu basılı tutarak oksijenini kontrol et.
 
-[GitHub üzerinden geri bildirim bırak](https://github.com/msinandemir/kictan-basa-playtest/issues/new?title=%5BWindows%200.11%5D%20&body=Gemi%20ve%20g%C3%B6rev%0A%0ANe%20yapt%C4%B1m%3F%0A%0ANe%20bekledim%20ve%20ne%20oldu%3F%0A%0ATekrar%20oluyor%20mu%3F%0A%0AVarsa%20FPS%2C%20ekran%20kart%C4%B1%20ve%20%C3%A7%C3%B6z%C3%BCn%C3%BCrl%C3%BCk%0A) · [Lisanslar ve ses kaynakları](https://github.com/msinandemir/kictan-basa-playtest/releases/download/v0.11.0-playtest.1/LISANSLAR.txt) · [SHA-256](https://github.com/msinandemir/kictan-basa-playtest/releases/download/v0.11.0-playtest.1/SHA256SUMS.txt)
+## Varsayılan kontroller
+
+| İşlem | Tuş |
+| --- | --- |
+| Hareket ve hızlanma | WASD · Shift |
+| Tablet ve menü | Tab · Esc |
+| Temizlik, boya, tamir | 1 · 2 · 3 |
+| Aleti kullan | Sol fare |
+| Dal, yüksel, saate bak | Ctrl · Boşluk · G |
+| Etkileşim ve robot | F · E |
+| Fotoğraf çek | P |
+
+Önceki sürümden geliyorsan kayıtlarını yedekle. Windows'ta Win + R ile `%APPDATA%\Godot\app_userdata\Kıçtan Başa\player` klasörünü açıp bir kopyasını saklayabilirsin. Mevcut kariyerin için **Devam Et** seçeneğini kullan.
+
+---
+
+[**Windows sürümünü indir**](https://github.com/msinandemir/kictan-basa-playtest/releases/download/v1/KictanBasa.exe)　·　[SHA-256](https://github.com/msinandemir/kictan-basa-playtest/releases/download/v1/SHA256SUMS.txt)　·　[Lisanslar ve ses kaynakları](https://github.com/msinandemir/kictan-basa-playtest/releases/download/v1/LISANSLAR.txt)
+
+Bir sorunla karşılaşırsan [bildirim açarken](https://github.com/msinandemir/kictan-basa-playtest/issues/new?title=%5Bv1%5D%20) aracın adını, yaptığın işlemi ve ne olduğunu yaz. Bildirimler herkese açık. Kayıt dosyanı veya kişisel bilgilerini paylaşma.
